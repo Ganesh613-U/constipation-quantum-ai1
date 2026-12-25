@@ -1,0 +1,47 @@
+{
+  "flow": {
+    "merged_BHQ_records": 16539,
+    "age_ge_20": 16539,
+    "not_pregnant": 16089,
+    "valid_outcome": 14187
+  },
+  "n": 14187,
+  "cases": 1440,
+  "prevalence": 0.10150137449777966,
+  "weighted_prevalence": 0.09474147968641866,
+  "n_train": 10640,
+  "n_test": 3547,
+  "test_cases": 360,
+  "quantum_features": [
+    "Female",
+    "Age",
+    "Energy_kcal",
+    "Fat_g",
+    "Moisture_L",
+    "Fiber_g",
+    "Waist",
+    "PIR"
+  ],
+  "qsvm": {
+    "bandwidth": 0.01,
+    "C": 1.0,
+    "n_support": 2499
+  },
+  "pqk": {
+    "bandwidth": 0.1,
+    "gamma": 0.5,
+    "C": 0.1
+  },
+  "rbf": {
+    "gamma": 0.01,
+    "C": 0.1
+  },
+  "runtime_min": 39.726822980244954,
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pennylane": "0.45.1",
+    "xgboost": "3.4.1",
+    "torch": "2.14.1+cpu"
+  }
+}
