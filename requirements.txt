@@ -1,0 +1,9 @@
+﻿# Versions used for the reported run (Python 3.13, CPU, Linux)
+numpy==2.4.6
+pennylane==0.45.1
+xgboost==3.4.1
+torch==2.14.1
+pandas>=2.0
+scipy>=1.11
+matplotlib>=3.8
+scikit-learn>=1.3
