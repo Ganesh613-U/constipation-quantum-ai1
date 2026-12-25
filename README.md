@@ -7,12 +7,13 @@ files from the U.S. CDC; the pipeline downloads them itself.
 
 ## Contents
 
-| Path | What it is |
+| File | What it is |
 |---|---|
-| `code/constipation_quantum_ai.py` | Full pipeline: download, cohort, models, statistics, figures, ablations |
-| `code/make_framework_figure.py` | Draws the study framework figure |
-| `code/requirements.txt` | Package versions used for the reported run |
-| `results/` | Every CSV/JSON output reported in the paper, plus the run log |
+| `constipation_quantum_ai.py` | Full pipeline: download, cohort, models, statistics, figures, ablations |
+| `make_framework_figure.py` | Draws the study framework figure |
+| `requirements.txt` | Package versions used for the reported run |
+| `table1_descriptives.csv` ... `table3_delong_tests.csv`, `ablation_*.csv`, `permutation_importance.csv`, `decision_curve.csv`, `control_fullinfo_3000.csv`, and the other `*.csv` files | Every CSV output reported in the paper |
+| `summary.json`, `run_log.txt`, `run_cpu.txt` | Run summary and the logs of the reported run |
 
 ## Headline results (held-out test set, n = 3,547; 360 cases)
 
@@ -34,13 +35,13 @@ depolarizing noise, learning curves).
 
 ## Reproduce
 
-Run from an empty working folder. Outputs go to `results/` and the raw files to `nhanes_raw/`
-inside the working folder.
+Run from a copy of this repository. The script writes outputs to a `results/` folder and the raw
+files to `nhanes_raw/`, both created next to the script.
 
 ```powershell
-pip install -r code/requirements.txt
-python code/constipation_quantum_ai.py        # about 11 minutes on a laptop CPU
-python code/make_framework_figure.py
+pip install -r requirements.txt
+python constipation_quantum_ai.py        # about 11 minutes on a laptop CPU
+python make_framework_figure.py
 ```
 
 Set `NHANES_DIR` or `OUT_DIR` to change where the raw files or outputs are written.
