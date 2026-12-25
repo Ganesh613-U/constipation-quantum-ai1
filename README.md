@@ -54,4 +54,4 @@ for Health Statistics: https://wwwn.cdc.gov/nchs/nhanes/
 
 ## Citation and license
 
-Citation and license: to be added by the authors.
+This code is released under the MIT License (see `LICENSE`). The citation will be added on publication.
